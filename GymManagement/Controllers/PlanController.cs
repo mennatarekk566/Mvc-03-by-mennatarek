@@ -8,11 +8,6 @@ namespace GymManagement.Controllers
     {
         private GymDbContext dbContext = new();
 
-        public IActionResult IndexTest()
-        {
-            return View();
-        }
-
         public async Task<IActionResult> Index()
         {
             var plans = await dbContext.Plans.ToListAsync();
